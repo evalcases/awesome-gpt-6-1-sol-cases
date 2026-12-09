@@ -1,6 +1,6 @@
 # Pelican on Saturn's Rings and Walk Cycle
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle
 
 Two animation jobs compared between GPT-6.1 Sol and GPT-6.2 Sol: an SVG pelican cycling around Saturn's rings and a looping human walk cycle.
 
@@ -14,9 +14,9 @@ Two animation jobs compared between GPT-6.1 Sol and GPT-6.2 Sol: an SVG pelican 
 
 ## Side-by-side output
 
-[![Pelican on Saturn's Rings and Walk Cycle — watch on VibeBench](https://files.evalcases.com/cases/pelican-saturn-and-walk-cycle/video-1-poster-b7b351e31cf4.jpg)](https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle)
+[![Pelican on Saturn's Rings and Walk Cycle — watch on EvalCases](https://files.evalcases.com/cases/pelican-saturn-and-walk-cycle/video-1-poster-b7b351e31cf4.jpg)](https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle)
 
 ## What the author said
 
@@ -29,6 +29,6 @@ Two animation jobs compared between GPT-6.1 Sol and GPT-6.2 Sol: an SVG pelican 
 > Which upgrade do you see?
 
 ---
-[Original post](https://x.com/monkeys_im/status/2122989923729084889) by @monkeys_im · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle)
+[Original post](https://x.com/monkeys_im/status/2122989923729084889) by @monkeys_im · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/pelican-saturn-and-walk-cycle)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-1-sol-cases/issues/new)._

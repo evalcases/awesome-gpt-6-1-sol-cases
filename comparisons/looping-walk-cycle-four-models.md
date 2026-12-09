@@ -1,6 +1,6 @@
 # Looping Walk Cycle: Four Models
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/looping-walk-cycle-four-models
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/looping-walk-cycle-four-models
 
 A natural looping walk cycle of a person crossing the screen, from GPT-6.2 Sol, GPT-6.1 Sol, Opus 5.5 and Gemini 4 Carbon.
 
@@ -13,9 +13,9 @@ A natural looping walk cycle of a person crossing the screen, from GPT-6.2 Sol, 
 
 ## Side-by-side output
 
-[![Looping Walk Cycle: Four Models — watch on VibeBench](https://files.evalcases.com/cases/looping-walk-cycle-four-models/video-1-poster-01b131b675f6.jpg)](https://www.evalcases.com/cases/looping-walk-cycle-four-models)
+[![Looping Walk Cycle: Four Models — watch on EvalCases](https://files.evalcases.com/cases/looping-walk-cycle-four-models/video-1-poster-01b131b675f6.jpg)](https://www.evalcases.com/cases/looping-walk-cycle-four-models)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/looping-walk-cycle-four-models)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/looping-walk-cycle-four-models)
 
 ## What the author said
 
@@ -28,6 +28,6 @@ A natural looping walk cycle of a person crossing the screen, from GPT-6.2 Sol, 
 > Which walk looks the most natural?
 
 ---
-[Original post](https://x.com/monkeys_im/status/2123061055677137354) by @monkeys_im · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/looping-walk-cycle-four-models)
+[Original post](https://x.com/monkeys_im/status/2123061055677137354) by @monkeys_im · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/looping-walk-cycle-four-models)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-1-sol-cases/issues/new)._

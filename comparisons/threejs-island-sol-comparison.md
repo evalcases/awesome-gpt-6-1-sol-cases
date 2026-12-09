@@ -1,6 +1,6 @@
 # Three.js 3D Island Comparison
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/threejs-island-sol-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/threejs-island-sol-comparison
 
 The same Three.js 3D island task done by Hydrogen in about 90 seconds versus 30 minutes for GPT-6.1 Sol Ultra.
 
@@ -37,6 +37,6 @@ The same Three.js 3D island task done by Hydrogen in about 90 seconds versus 30 
 > 不过，最后说一句Tibo，你们家模型现在连 Flash 都快打不过了吗？？🤡
 
 ---
-[Original post](https://x.com/laopai1990/status/2121502334866096160) by @laopai1990 · added to VibeBench on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/threejs-island-sol-comparison)
+[Original post](https://x.com/laopai1990/status/2121502334866096160) by @laopai1990 · added to EvalCases on 2026-11-14 · [View on evalcases.com](https://www.evalcases.com/cases/threejs-island-sol-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-1-sol-cases/issues/new)._

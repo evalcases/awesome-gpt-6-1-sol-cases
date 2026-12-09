@@ -1,6 +1,6 @@
 # Cathedral of Ice Comparison
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/cathedral-of-ice-comparison
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/cathedral-of-ice-comparison
 
 Four models build the same ice cathedral scene, compared on look, cost and time.
 
@@ -34,6 +34,6 @@ Four models build the same ice cathedral scene, compared on look, cost and time.
 > Which one would you pick? 👀
 
 ---
-[Original post](https://x.com/EnvolDev/status/2122105333887934810) by @EnvolDev · added to VibeBench on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/cathedral-of-ice-comparison)
+[Original post](https://x.com/EnvolDev/status/2122105333887934810) by @EnvolDev · added to EvalCases on 2026-11-15 · [View on evalcases.com](https://www.evalcases.com/cases/cathedral-of-ice-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-1-sol-cases/issues/new)._

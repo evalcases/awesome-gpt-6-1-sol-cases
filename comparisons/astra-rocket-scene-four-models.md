@@ -1,6 +1,6 @@
 # Rocket Scene Across Four GPT Models
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/astra-rocket-scene-four-models
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/astra-rocket-scene-four-models
 
 A rocket scene compared across GPT-6.2 Astra, GPT-6 Astra, GPT-6.2 Sol and GPT-6.1 Sol.
 
@@ -13,9 +13,9 @@ A rocket scene compared across GPT-6.2 Astra, GPT-6 Astra, GPT-6.2 Sol and GPT-6
 
 ## Side-by-side output
 
-[![Rocket Scene Across Four GPT Models — watch on VibeBench](https://files.evalcases.com/cases/astra-rocket-scene-four-models/video-1-poster-add71c70e925.jpg)](https://www.evalcases.com/cases/astra-rocket-scene-four-models)
+[![Rocket Scene Across Four GPT Models — watch on EvalCases](https://files.evalcases.com/cases/astra-rocket-scene-four-models/video-1-poster-add71c70e925.jpg)](https://www.evalcases.com/cases/astra-rocket-scene-four-models)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/astra-rocket-scene-four-models)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/astra-rocket-scene-four-models)
 
 ## What the author said
 
@@ -28,6 +28,6 @@ A rocket scene compared across GPT-6.2 Astra, GPT-6 Astra, GPT-6.2 Sol and GPT-6
 > Which one do you think performed the best?
 
 ---
-[Original post](https://x.com/Bhavani_00007/status/2123101816435159519) by @Bhavani_00007 · added to VibeBench on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-rocket-scene-four-models)
+[Original post](https://x.com/Bhavani_00007/status/2123101816435159519) by @Bhavani_00007 · added to EvalCases on 2026-11-18 · [View on evalcases.com](https://www.evalcases.com/cases/astra-rocket-scene-four-models)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-1-sol-cases/issues/new)._

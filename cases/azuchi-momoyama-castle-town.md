@@ -1,6 +1,6 @@
 # Azuchi-Momoyama Castle Town Diorama
 
-> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/azuchi-momoyama-castle-town
+> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/azuchi-momoyama-castle-town
 
 An interactive HTML and Three.js diorama of an Azuchi-Momoyama-period castle town.
 
@@ -49,13 +49,13 @@ HTML + Three.jsを使用し、16世紀末の安土桃山時代の日本の城下
 
 ## Output
 
-[![Azuchi-Momoyama Castle Town Diorama — watch on VibeBench](https://files.evalcases.com/cases/azuchi-momoyama-castle-town/x-image-9ca59eb57492.jpg)](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
+[![Azuchi-Momoyama Castle Town Diorama — watch on EvalCases](https://files.evalcases.com/cases/azuchi-momoyama-castle-town/x-image-9ca59eb57492.jpg)](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
 
-▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
+▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
 
 **Note:** Via @takamasa045 on X.
 
 ---
-[Original post](https://x.com/takamasa045/status/2119769277846990949) by @takamasa045 · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
+[Original post](https://x.com/takamasa045/status/2119769277846990949) by @takamasa045 · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-1-sol-cases/issues/new)._
