@@ -49,9 +49,9 @@ HTML + Three.jsを使用し、16世紀末の安土桃山時代の日本の城下
 
 ## Output
 
-[![Azuchi-Momoyama Castle Town Diorama](https://files.evalcases.com/cases/azuchi-momoyama-castle-town/cover-670c83578d2a.jpg)](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
+[![Azuchi-Momoyama Castle Town Diorama — watch on VibeBench](https://files.evalcases.com/cases/azuchi-momoyama-castle-town/x-image-9ca59eb57492.jpg)](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
 
-▶ [See the result on VibeBench](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
+▶ [Watch the video on VibeBench](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
 
 **Note:** Via @takamasa045 on X.
 
