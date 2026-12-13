@@ -5,7 +5,7 @@
 The best real-world GPT-6.1 Sol outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** OpenAI  
-**Released:** 2026-09-29  
+**Released:** 2026-09-28  
 **On EvalCases:** https://www.evalcases.com/models/gpt-6-1-sol
 
 ## Cases (1)
