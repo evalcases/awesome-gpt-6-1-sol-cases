@@ -8,11 +8,19 @@ The best real-world GPT-6.1 Sol outputs people posted, picked by [EvalCases](htt
 **Released:** 2026-09-29  
 **On EvalCases:** https://www.evalcases.com/models/gpt-6-1-sol
 
+## Featured with Full Prompts
+
+Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on any page below:
+
+- **[Full prompt included] Nine-Cylinder Radial Engine** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/carbon-radial-engine-comparison)
+- **[Full prompt included] Airbus A380 Takeoff in Three.js** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/a380-takeoff-threejs)
+- **[Full prompt included] Azuchi-Momoyama Castle Town Diorama** — GPT-6.1 Sol · 3D worlds · [View & copy prompt](https://www.evalcases.com/cases/azuchi-momoyama-castle-town)
+
 ## Cases (1)
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/azuchi-momoyama-castle-town"><img src="assets/thumbs/azuchi-momoyama-castle-town.jpg" width="200" alt="Azuchi-Momoyama Castle Town Diorama"></a><br><a href="cases/azuchi-momoyama-castle-town.md">Azuchi-Momoyama Castle Town Diorama</a> · 👍 38</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/azuchi-momoyama-castle-town"><img src="assets/thumbs/azuchi-momoyama-castle-town.jpg" width="200" alt="Azuchi-Momoyama Castle Town Diorama"></a><br><a href="cases/azuchi-momoyama-castle-town.md">Azuchi-Momoyama Castle Town Diorama</a> · 👍 38<br><small>Full prompt included</small></td>
 </tr>
 </table>
 
@@ -23,9 +31,9 @@ GPT-6.1 Sol side by side with other models. Each comparison also appears in the 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sol-6-2-vs-6-1-3d-scene"><img src="assets/thumbs/sol-6-2-vs-6-1-3d-scene.jpg" width="200" alt="3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol"></a><br><a href="comparisons/sol-6-2-vs-6-1-3d-scene.md">3D Scene: GPT-6.2 Sol vs GPT-6.1 Sol</a> · 👍 546</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-radial-engine-comparison"><img src="assets/thumbs/carbon-radial-engine-comparison.jpg" width="200" alt="Nine-Cylinder Radial Engine"></a><br><a href="comparisons/carbon-radial-engine-comparison.md">Nine-Cylinder Radial Engine</a> · 👍 337</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/carbon-radial-engine-comparison"><img src="assets/thumbs/carbon-radial-engine-comparison.jpg" width="200" alt="Nine-Cylinder Radial Engine"></a><br><a href="comparisons/carbon-radial-engine-comparison.md">Nine-Cylinder Radial Engine</a> · 👍 337<br><small>Full prompt included</small></td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/cathedral-of-ice-comparison"><img src="assets/thumbs/cathedral-of-ice-comparison.jpg" width="200" alt="Cathedral of Ice Comparison"></a><br><a href="comparisons/cathedral-of-ice-comparison.md">Cathedral of Ice Comparison</a> · 👍 148</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="assets/thumbs/a380-takeoff-threejs.jpg" width="200" alt="Airbus A380 Takeoff in Three.js"></a><br><a href="comparisons/a380-takeoff-threejs.md">Airbus A380 Takeoff in Three.js</a> · 👍 121</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/a380-takeoff-threejs"><img src="assets/thumbs/a380-takeoff-threejs.jpg" width="200" alt="Airbus A380 Takeoff in Three.js"></a><br><a href="comparisons/a380-takeoff-threejs.md">Airbus A380 Takeoff in Three.js</a> · 👍 121<br><small>Full prompt included</small></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/threejs-island-sol-comparison"><img src="assets/thumbs/threejs-island-sol-comparison.jpg" width="200" alt="Three.js 3D Island Comparison"></a><br><a href="comparisons/threejs-island-sol-comparison.md">Three.js 3D Island Comparison</a> · 👍 98</td>
